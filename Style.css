@@ -1,0 +1,280 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+}
+
+#header{
+    background-image: url(Background.jfif);
+    background-repeat: no-repeat;
+    background-size:cover;
+    width: 100%;
+    height: 100vh;
+}
+.list{
+    color: #fff;
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap: 60px;
+    cursor: pointer;
+    font-size: 22px;
+}
+
+.list li {
+    margin-top: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.list li:hover {
+    text-decoration: underline;
+    font-size: 23px;
+}
+
+#hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    position: relative;
+}
+
+.Text {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.Text h1 {
+    font-size: 90px;
+    font-weight: 900;
+}
+
+.Text p {
+    font-size: 30px;
+    font-style: italic;
+}
+
+.btn {
+    border: 2px solid red;
+    padding: 15px;
+    border-radius: 35px;
+    background-color: red;
+    cursor: pointer;
+    font-size: 30px;
+}
+
+.btn:hover {
+    background-color: rgb(177, 54, 54);
+}
+
+.text {
+    font-size: 25px;
+    text-align: center;
+}
+
+#about {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    align-items: center;
+    height: 50vh;
+}
+
+#about h2 {
+    font-size: 60px;
+}
+
+#about p {
+    font-size: 25px;
+}
+
+#details {
+    margin-top: 20px;
+    height: 90vh;
+}
+
+#details h2 {
+    text-align: center;
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+.Container {
+    margin-top: 50px;
+    height: 50vh;
+    display: flex;
+    justify-content: space-around;
+}
+
+.cards {
+    height: 550px;
+    width: 400px;
+    border-radius: 14px;
+    border: 2px solid white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    cursor: pointer;
+}
+
+.cards img {
+    margin-top: 10px;
+    border: 2px solid black;
+    border-radius: 14px;
+    height: 400px;
+    width: 300px;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 30px;
+    align-items: center;
+    font-style: italic;
+}
+
+#Booking {
+    margin-top: 20px;
+    height: 90vh;
+}
+
+.pcard {
+    margin-top: 50px;
+}
+
+.pinfo {
+    gap: 50px;
+    margin-top: 20px;
+}
+
+.Backstage {
+    margin-top: 20px;
+    background-color: rgb(179, 0, 0);
+}
+
+.Stand {
+    font-size: 40px;
+    font-style: italic;
+}
+
+.price {
+    color: red;
+}
+
+.Backstage .price {
+    color: white;
+}
+
+#Booking h2 {
+    text-align: center;
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+#contact {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 60vh;
+}
+
+#contact h2 {
+    text-align: center;
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+#Location {
+    height: 70vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#Location h2 {
+    text-align: center;
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+#Location img {
+    width: 70%;
+    height: 50vh;
+}
+
+form {
+    margin-top: 10px;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+input,
+textarea {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+}
+
+textarea {
+    resize: none;
+    height: 120px;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    background: #ff0055;
+    color: #fff;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff3380;
+}
+
+#footer {
+    margin-top: 20px;
+    height: 30vh;
+    background: #111;
+    padding: 30px 10%;
+    text-align: center;
+}
+
+.social-icons {
+    margin: 15px 0;
+}
+
+.social-icons i {
+    margin: 0 10px;
+    font-size: 1.5rem;
+    color: #ff0055;
+    transition: 0.3s;
+}
+
+.social-icons i:hover {
+    color: #fff;
+}
